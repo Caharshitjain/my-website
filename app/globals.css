@@ -1,0 +1,6006 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.ipo-home {
+  background: #081321;
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+.ipo-home a {
+  text-decoration: none;
+}
+
+.ipo-home section {
+  scroll-margin-top: 100px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  min-height: 85px;
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #0b1728;
+  border-bottom: 1px solid #26374d;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo span {
+  color: #34d399;
+}
+
+.nav-links,
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.nav-links a,
+.login-btn {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: #34d399;
+}
+
+.signup-btn,
+.primary-btn,
+.secondary-btn {
+  display: inline-block;
+  padding: 13px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.signup-btn,
+.primary-btn {
+  background: #10b981;
+  color: #041710;
+}
+
+.secondary-btn {
+  border: 1px solid #52647b;
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 550px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  background: radial-gradient(
+    ellipse at 85% 40%,
+    #153b39,
+    #081321 65%
+  );
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 750px;
+}
+
+.tagline,
+.section-tag {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2.5px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 4.5vw, 68px);
+  line-height: 1.15;
+  margin: 20px 0;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #34d399;
+}
+
+.hero-description {
+  color: #b6c3d4;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 620px;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.hero-card {
+  width: 360px;
+  flex-shrink: 0;
+  padding: 35px;
+  border: 1px solid #315449;
+  border-radius: 20px;
+  background: #101f32;
+  box-shadow: 0 20px 60px #0004;
+}
+
+.hero-card h2 {
+  font-size: 30px;
+  margin: 18px 0;
+}
+
+.hero-card p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.rating-preview {
+  background: #123c35;
+  color: #34d399;
+  border: 1px solid #10b981;
+  border-radius: 14px;
+  text-align: center;
+  font-size: 64px;
+  font-weight: bold;
+  padding: 10px;
+  margin: 25px 0 15px;
+}
+
+/* MARKET OVERVIEW */
+
+.market-stats {
+  padding: 35px 8%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  background: #0b1728;
+}
+
+.stat-card {
+  padding: 25px 18px;
+  border: 1px solid #26374d;
+  border-radius: 12px;
+  background: #101f32;
+  text-align: center;
+}
+
+.stat-card h2 {
+  color: #34d399;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+.stat-card p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* SECTIONS */
+
+.ipo-section,
+.methodology,
+.services,
+.contact {
+  padding: 75px 8%;
+}
+
+.ipo-section h2,
+.methodology h2,
+.services h2,
+.contact h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.ipo-section > p:not(.section-tag),
+.methodology > p:not(.section-tag) {
+  color: #aebdd0;
+}
+
+/* IPO TABLE */
+
+.ipo-table-wrapper {
+  margin-top: 30px;
+  border: 1px solid #26374d;
+  border-radius: 12px;
+  overflow-x: auto;
+  background: #101f32;
+}
+
+.ipo-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ipo-table th {
+  padding: 20px;
+  color: #cbd5e1;
+  font-size: 14px;
+  background: #15263b;
+  border-bottom: 1px solid #26374d;
+}
+
+.ipo-table td {
+  padding: 20px;
+  font-size: 14px;
+}
+
+.ipo-table .empty-state {
+  text-align: center;
+  color: #94a3b8;
+  padding: 60px 20px;
+}
+
+/* RATING CARDS */
+
+.methodology {
+  background: #0b1728;
+}
+
+.rating-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+  margin: 35px 0;
+}
+
+.rating-card {
+  padding: 25px 12px;
+  border: 1px solid #26374d;
+  border-radius: 12px;
+  background: #101f32;
+  text-align: center;
+}
+
+.grade {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.rating-card p {
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+.excellent {
+  color: #34d399;
+}
+
+.strong {
+  color: #a3e635;
+}
+
+.moderate {
+  color: #facc15;
+}
+
+.weak {
+  color: #fb923c;
+}
+
+.risky {
+  color: #f87171;
+}
+
+/* PREMIUM RESEARCH */
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.service-card {
+  padding: 30px 24px;
+  border: 1px solid #26374d;
+  border-radius: 14px;
+  background: #101f32;
+}
+
+.service-card h3 {
+  color: #34d399;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #aebdd0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.premium-action {
+  margin-top: 35px;
+  text-align: center;
+}
+
+/* CONTACT AND FOOTER */
+
+.contact {
+  background: #102637;
+  text-align: center;
+}
+
+.contact a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 28px;
+  background: #10b981;
+  color: #041710;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.footer {
+  padding: 45px 8%;
+  background: #050d18;
+  text-align: center;
+}
+
+.footer h3 {
+  color: #34d399;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.disclaimer {
+  max-width: 900px;
+  margin: 25px auto;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .rating-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    position: static;
+    padding: 20px 5%;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 60px 6%;
+    min-height: auto;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+
+  .market-stats,
+  .rating-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ipo-section,
+  .methodology,
+  .services,
+  .contact {
+    padding: 50px 6%;
+  }
+}
+
+/* =================================
+   FINTREX VENTURE - LOGIN PAGE
+   ================================= */
+
+.auth-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: radial-gradient(
+    ellipse at 50% 20%,
+    #153b39,
+    #081321 65%
+  );
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 42px;
+  background: #101f32;
+  border: 1px solid #26374d;
+  border-radius: 20px;
+  box-shadow: 0 25px 70px #0005;
+}
+
+/* BRAND LOGO */
+
+.auth-card .brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.auth-card .brandmark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #10b981;
+  color: #081321;
+  font-size: 30px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.auth-card .brand b {
+  color: #34d399;
+}
+
+.auth-card .brand small {
+  display: block;
+  color: #94a3b8;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+/* LOGIN HEADING */
+
+.auth-card .eyebrow {
+  color: #34d399;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.auth-card h1 {
+  font-size: 36px;
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+
+.auth-card p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* LOGIN FORM */
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 28px;
+}
+
+.auth-form label {
+  color: #e2e8f0;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 9px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 22px;
+  border: 1px solid #34465b;
+  border-radius: 8px;
+  background: #081321;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.auth-form input::placeholder {
+  color: #64748b;
+}
+
+.auth-form input:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px #10b98120;
+}
+
+.auth-form .btn.primary {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #10b981;
+  color: #041710;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.auth-form .btn.primary:hover {
+  background: #34d399;
+}
+
+.auth-form .btn.primary:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+/* ERROR MESSAGE */
+
+.auth-error {
+  padding: 13px;
+  margin-top: 20px;
+  border: 1px solid #ef4444;
+  border-radius: 8px;
+  background: #ef444415;
+  color: #fca5a5;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+
+.auth-card .auth-foot {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #26374d;
+  text-align: center;
+  font-size: 12px;
+}
+
+.auth-card .back-link {
+  display: block;
+  text-align: center;
+  margin-top: 22px;
+  color: #34d399;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.auth-card .back-link:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 28px 22px;
+  }
+
+  .auth-card h1 {
+    font-size: 30px;
+  }
+
+  .auth-card .brand {
+    font-size: 17px;
+  }
+}
+
+/* =================================
+   FINTREX VENTURE - ADMIN DASHBOARD
+   ================================= */
+
+.admin-shell {
+  min-height: 100vh;
+  padding: 45px 6%;
+  background: #081321;
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.admin-card {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #101f32;
+  border: 1px solid #26374d;
+  border-radius: 18px;
+}
+
+.admin-card.wide {
+  max-width: 1400px;
+  min-height: 550px;
+}
+
+.admin-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #26374d;
+}
+
+/* ADMIN BRAND */
+
+.admin-card .brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.admin-card .brandmark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: #10b981;
+  color: #081321;
+  border-radius: 12px;
+  font-size: 30px;
+  flex-shrink: 0;
+}
+
+.admin-card .brand b {
+  color: #34d399;
+}
+
+.admin-card .brand small {
+  display: block;
+  color: #94a3b8;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* ADMIN HEADINGS */
+
+.admin-card .eyebrow {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2.5px;
+  margin-bottom: 12px;
+}
+
+.admin-card h1 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin-bottom: 12px;
+}
+
+.admin-card p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.admin-card p b {
+  color: #34d399;
+}
+
+/* ADMIN BUTTONS */
+
+.admin-card .btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.admin-card .btn.secondary {
+  background: transparent;
+  border: 1px solid #52647b;
+  color: #e2e8f0;
+}
+
+.admin-card .btn.secondary:hover {
+  background: #26374d;
+}
+
+.admin-card .btn.primary {
+  background: #10b981;
+  color: #081321;
+  border: none;
+  margin-top: 20px;
+}
+
+.admin-card .btn:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+/* ADMIN MODULE CARDS */
+
+.admin-tiles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin: 40px 0;
+}
+
+.admin-tiles > div {
+  min-height: 180px;
+  padding: 25px;
+  border: 1px solid #30445b;
+  border-radius: 14px;
+  background: #0b1728;
+  transition: 0.2s;
+}
+
+.admin-tiles > div:hover {
+  border-color: #34d399;
+  transform: translateY(-3px);
+}
+
+.admin-tiles span {
+  display: block;
+  color: #34d399;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.admin-tiles b {
+  display: block;
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.admin-tiles small {
+  display: block;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* SETUP STATUS */
+
+.admin-notice {
+  padding: 25px;
+  background: #0c292b;
+  border: 1px solid #205c50;
+  border-left: 4px solid #10b981;
+  border-radius: 10px;
+}
+
+.admin-notice b {
+  display: block;
+  color: #34d399;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.admin-notice p {
+  color: #b6c3d4;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .admin-tiles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-shell {
+    padding: 20px 4%;
+  }
+
+  .admin-card {
+    padding: 22px;
+  }
+
+  .admin-top {
+    flex-wrap: wrap;
+  }
+
+  .admin-tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-card .brand {
+    font-size: 17px;
+  }
+}
+
+/* IPO MANAGEMENT STATISTICS */
+
+.ipo-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.ipo-stat {
+  padding: 25px;
+  background: #0b1728;
+  border: 1px solid #26374d;
+  border-radius: 12px;
+}
+
+.ipo-stat p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.ipo-stat h2 {
+  color: #34d399;
+  font-size: 36px;
+  margin-top: 10px;
+}
+
+/* IPO STATUS */
+
+.status-published,
+.status-draft {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-published {
+  background: #064e3b;
+  color: #6ee7b7;
+}
+
+.status-draft {
+  background: #422d0b;
+  color: #facc15;
+}
+
+.ipo-rating-value {
+  color: #34d399;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* IPO ACTION BUTTONS */
+
+.ipo-actions {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.action-edit,
+.action-publish,
+.action-delete {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.action-edit {
+  background: #172f50;
+  border: 1px solid #2563eb;
+  color: #93c5fd;
+}
+
+.action-publish {
+  background: #123c35;
+  border: 1px solid #10b981;
+  color: #6ee7b7;
+}
+
+.action-delete {
+  background: #451a1a;
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+}
+
+.delete-confirm form {
+  padding: 12px;
+  margin-top: 10px;
+  background: #101f32;
+  border: 1px solid #ef4444;
+  border-radius: 8px;
+}
+
+.delete-confirm input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+  background: #081321;
+  color: white;
+  border: 1px solid #52647b;
+  border-radius: 5px;
+}
+
+#ipo-form {
+  scroll-margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .ipo-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* IPO SEARCH AND FILTERS */
+
+.ipo-filter-panel {
+  margin: 30px 0;
+  padding: 24px;
+  background: #101f32;
+  border: 1px solid #26374d;
+  border-radius: 14px;
+}
+
+.ipo-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px 18px;
+  background: #081321;
+  color: #ffffff;
+  border: 1px solid #34455b;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.ipo-search:focus {
+  border-color: #34d399;
+}
+
+.ipo-search::placeholder {
+  color: #94a3b8;
+}
+
+.ipo-filter-tabs {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.filter-tab {
+  padding: 11px 24px;
+  background: #081321;
+  color: #cbd5e1;
+  border: 1px solid #34455b;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-tab.active {
+  background: #10b981;
+  border-color: #10b981;
+  color: #081321;
+}
+
+.filter-tab:hover {
+  border-color: #34d399;
+}
+
+.ipo-filter-controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ipo-filter-controls select {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px 16px;
+  background: #081321;
+  color: #ffffff;
+  border: 1px solid #34455b;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.reset-filters {
+  padding: 12px 20px;
+  background: transparent;
+  color: #34d399;
+  border: 1px solid #10b981;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.reset-filters:hover {
+  background: #064e3b;
+}
+
+.ipo-result-count {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .ipo-filter-panel {
+    padding: 15px;
+  }
+
+  .ipo-filter-controls {
+    flex-direction: column;
+  }
+
+  .filter-tab {
+    padding: 10px 16px;
+  }
+}
+
+/* INDIVIDUAL IPO RESEARCH PAGE */
+
+.research-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 24px;
+}
+
+.research-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin: 30px 0;
+  padding: 35px;
+  background: #101f32;
+  border: 1px solid #26374d;
+  border-radius: 16px;
+}
+
+.research-header h1 {
+  font-size: 36px;
+  color: #ffffff;
+  margin: 15px 0;
+}
+
+.research-header p {
+  color: #94a3b8;
+}
+
+.research-rating {
+  min-width: 170px;
+  text-align: center;
+  padding: 24px;
+  background: #081321;
+  border: 1px solid #10b981;
+  border-radius: 14px;
+}
+
+.research-rating h2 {
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.research-heading {
+  color: #ffffff;
+  margin: 35px 0 20px;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.research-stat {
+  padding: 24px;
+  background: #101f32;
+  border: 1px solid #26374d;
+  border-radius: 12px;
+}
+
+.research-stat p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.research-stat h3 {
+  color: #ffffff;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+
+.research-summary {
+  margin-top: 35px;
+  padding: 30px;
+  background: #101f32;
+  border: 1px solid #26374d;
+  border-radius: 14px;
+}
+
+.research-summary h2 {
+  color: #ffffff;
+  margin: 15px 0;
+}
+
+.research-summary p {
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+.premium-research-card {
+  margin-top: 35px;
+  padding: 35px;
+  background: #101f32;
+  border: 1px solid #10b981;
+  border-radius: 16px;
+}
+
+.premium-research-card h2 {
+  color: #ffffff;
+  margin: 15px 0;
+}
+
+.premium-research-card p {
+  color: #94a3b8;
+}
+
+.locked-research {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.locked-research div {
+  background: #081321;
+  border: 1px solid #26374d;
+  border-radius: 8px;
+  padding: 18px;
+  color: #cbd5e1;
+}
+
+.premium-research-card .primary-btn {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .research-header {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+  }
+
+  .research-header h1 {
+    font-size: 26px;
+  }
+
+  .research-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .research-stat {
+    padding: 15px;
+  }
+
+  .locked-research {
+    grid-template-columns: 1fr;
+  }
+
+  .premium-research-card {
+    padding: 20px;
+  }
+}
+
+/* ADMIN RESEARCH MANAGEMENT */
+
+.research-admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.research-admin-form label {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.research-admin-form select,
+.research-admin-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: #081321;
+  color: #ffffff;
+  border: 1px solid #34455b;
+  border-radius: 10px;
+  padding: 16px;
+  font-size: 15px;
+  outline: none;
+}
+
+.research-admin-form textarea {
+  line-height: 1.8;
+  resize: vertical;
+  min-height: 400px;
+  font-family: inherit;
+}
+
+.research-admin-form textarea:focus,
+.research-admin-form select:focus {
+  border-color: #10b981;
+}
+
+.research-admin-form button {
+  align-self: flex-start;
+  cursor: pointer;
+}
+
+.research-success {
+  background: #064e3b;
+  color: #a7f3d0;
+  border: 1px solid #10b981;
+  padding: 18px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+/* FINANCIAL ANALYSIS ENGINE */
+
+.financial-input-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.financial-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.financial-input label {
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.financial-input input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #081321;
+  color: #ffffff;
+  border: 1px solid #34455b;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.financial-input input:focus {
+  border-color: #10b981;
+}
+
+.financial-result-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.financial-result {
+  padding: 24px;
+  background: #081321;
+  border: 1px solid #26374d;
+  border-radius: 12px;
+}
+
+.financial-result p {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.financial-result h3 {
+  font-size: 28px;
+  color: #34d399;
+  margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+  .financial-input-grid,
+  .financial-result-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .financial-input-grid,
+  .financial-result-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Public IPO Rating Table Improvements */
+
+.ipo-table .research-link,
+.ipo-table .research-link:visited {
+  color: #34d399;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.ipo-table .research-link:hover {
+  color: #6ee7b7;
+  text-decoration: underline;
+}
+
+.ipo-table .grade {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ipo-table td {
+  vertical-align: middle;
+  padding: 22px 20px;
+}
+
+.ipo-table th {
+  white-space: nowrap;
+}
+
+.ipo-table tbody tr:hover {
+  background: rgba(52, 211, 153, 0.04);
+}
+
+/* FINTREX VENTURE MEMBERSHIP PAGE */
+
+.membership-section {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 70px 25px;
+}
+
+.membership-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.membership-heading h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  margin: 15px 0;
+  color: #f8fafc;
+}
+
+.membership-heading p {
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+.membership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.membership-card {
+  background: #111e30;
+  border: 1px solid #304052;
+  border-radius: 18px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  color: #f8fafc;
+}
+
+.membership-card.featured-plan {
+  border: 2px solid #10b981;
+}
+
+.plan-tag {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.membership-card h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.membership-price {
+  font-size: 56px;
+  font-weight: 800;
+  color: #34d399;
+}
+
+.membership-period {
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+.membership-card p {
+  line-height: 1.7;
+}
+
+.membership-features {
+  border-top: 1px solid #304052;
+  margin-top: 25px;
+  padding-top: 25px;
+  margin-bottom: 30px;
+  flex-grow: 1;
+}
+
+.membership-features div {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.membership-features span {
+  color: #34d399;
+  font-weight: bold;
+}
+
+.membership-saving {
+  background: rgba(16, 185, 129, 0.1);
+  color: #34d399;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.membership-button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: #10b981;
+  color: #071421;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.membership-button:disabled {
+  background: #253548;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.membership-notice {
+  text-align: center;
+  margin: 40px 0;
+  padding: 25px;
+  background: #111e30;
+  border: 1px solid #304052;
+  border-radius: 12px;
+}
+
+.membership-notice h3 {
+  color: #34d399;
+  margin-bottom: 12px;
+}
+
+.membership-notice p {
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+.membership-section details {
+  border-bottom: 1px solid #304052;
+  padding: 18px 0;
+}
+
+.membership-section summary {
+  cursor: pointer;
+  color: #34d399;
+  font-weight: 600;
+}
+
+.membership-section details p {
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .membership-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .membership-card {
+    padding: 25px;
+  }
+}
+
+/* CUSTOMER REGISTRATION PAGE */
+
+.registration-page {
+  min-height: 100vh;
+  background: #0b1725;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  color: #ffffff;
+}
+
+.registration-card {
+  width: 100%;
+  max-width: 480px;
+  background: #111e30;
+  border: 1px solid #263548;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+}
+
+.registration-logo {
+  display: block;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 30px;
+}
+
+.registration-logo span {
+  color: #34d399;
+}
+
+.registration-card h1 {
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.registration-description {
+  color: #94a3b8;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.registration-card label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.registration-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #0b1725;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 14px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.registration-card input:focus {
+  border-color: #34d399;
+}
+
+.registration-button {
+  width: 100%;
+  background: #10b981;
+  color: #ffffff;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.registration-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.registration-login {
+  text-align: center;
+  margin-top: 22px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.registration-login a,
+.registration-back {
+  color: #34d399;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.registration-benefits {
+  margin-top: 25px;
+  padding: 20px;
+  background: #0b1725;
+  border-radius: 10px;
+}
+
+.registration-benefits p {
+  color: #34d399;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.registration-back {
+  display: block;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.registration-error {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.registration-success {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid #10b981;
+  color: #6ee7b7;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  .registration-card {
+    padding: 25px;
+  }
+
+  .registration-card h1 {
+    font-size: 25px;
+  }
+}
+/* =========================================
+   ADMIN MEMBERSHIP MANAGEMENT
+========================================= */
+
+.admin-membership-page {
+  min-height: 100vh;
+  background: #080f1c;
+  color: #f1f5f9;
+  padding: 40px 5%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.admin-membership-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.admin-membership-brand {
+  color: #34d399 !important;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.admin-membership-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 12px;
+  color: #f8fafc;
+}
+
+.admin-membership-header p {
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.admin-membership-back {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #e2e8f0 !important;
+  background: #111c2e;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-membership-back:hover {
+  border-color: #34d399;
+  color: #34d399 !important;
+}
+
+.admin-membership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.admin-membership-card {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 14px;
+  padding: 25px;
+  transition: border-color 0.2s ease;
+}
+
+.admin-membership-card:hover {
+  border-color: #34d399;
+}
+
+.admin-membership-card p {
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 14px;
+}
+
+.admin-membership-card h2 {
+  color: #34d399;
+  font-size: 34px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.admin-membership-card span {
+  display: block;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.admin-membership-section {
+  margin-top: 40px;
+}
+
+.admin-membership-section > h2 {
+  font-size: 23px;
+  font-weight: 600;
+  color: #f8fafc;
+  margin-bottom: 20px;
+}
+
+.admin-membership-table-wrapper {
+  overflow-x: auto;
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 12px;
+}
+
+.admin-membership-table {
+  width: 100%;
+  min-width: 1050px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-membership-table th {
+  background: #172438;
+  color: #94a3b8;
+  padding: 18px 16px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.admin-membership-table td {
+  padding: 20px 16px;
+  border-top: 1px solid #263449;
+  color: #e2e8f0;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.admin-membership-table tbody tr:hover {
+  background: #152236;
+}
+
+.admin-membership-page .membership-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-membership-page .membership-status.free {
+  background: #263449;
+  color: #cbd5e1;
+}
+
+.admin-membership-page .membership-status.active {
+  background: #064e3b;
+  color: #6ee7b7;
+}
+
+.admin-membership-page .membership-status.expired,
+.admin-membership-page .membership-status.cancelled {
+  background: #450a0a;
+  color: #fca5a5;
+}
+
+.admin-membership-page .membership-status.pending,
+.admin-membership-page .membership-status.scheduled {
+  background: #422006;
+  color: #fcd34d;
+}
+
+.admin-membership-page .membership-status.inactive {
+  background: #263449;
+  color: #94a3b8;
+}
+
+.membership-manage-button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #34d399;
+  color: #052e16;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.membership-manage-button:disabled {
+  background: #334155;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.admin-membership-note {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 18px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .admin-membership-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-membership-page {
+    padding: 25px 20px;
+  }
+
+  .admin-membership-header h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 550px) {
+  .admin-membership-grid {
+    grid-template-columns: 1fr;
+  }
+}/* MEMBERSHIP SEARCH AND FILTERS */
+
+.membership-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.membership-filter-bar input,
+.membership-filter-bar select {
+  background: #111c2e;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 12px 15px;
+  font-size: 14px;
+  min-height: 44px;
+}
+
+.membership-filter-bar input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.membership-filter-bar select {
+  min-width: 170px;
+}
+
+.membership-filter-bar input:focus,
+.membership-filter-bar select:focus {
+  outline: 1px solid #34d399;
+  border-color: #34d399;
+}
+
+.membership-filter-bar button {
+  background: #34d399;
+  color: #052e16;
+  border: 1px solid #34d399;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.membership-filter-bar button.membership-reset-button {
+  background: #111c2e;
+  color: #cbd5e1;
+  border-color: #334155;
+}
+
+@media (max-width: 650px) {
+  .membership-filter-bar input,
+  .membership-filter-bar select,
+  .membership-filter-bar button {
+    width: 100%;
+  }
+}/* ADMIN MEMBERSHIP ACTIONS */
+
+.membership-action-button {
+  background: #34d399;
+  color: #052e16;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.membership-action-button:hover {
+  background: #10b981;
+}
+
+.membership-action-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.membership-action-form select {
+  background: #080f1c;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 12px 15px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.membership-confirmation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.membership-confirmation input {
+  accent-color: #34d399;
+}
+
+.admin-membership-page a.membership-manage-button {
+  display: inline-block;
+  background: #34d399;
+  color: #052e16;
+  border-radius: 7px;
+  padding: 8px 15px;
+  font-weight: 600;
+  text-decoration: none;
+}/* MEMBERSHIP AUDIT HISTORY */
+
+.audit-activity {
+  display: inline-block;
+  color: #34d399;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.admin-membership-table td {
+  vertical-align: middle;
+}/* MEMBERSHIP AUDIT BUTTON */
+
+.admin-membership-audit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  background: #34d399;
+  color: #080f1c;
+  border: 1px solid #34d399;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.admin-membership-audit-button:hover {
+  background: #10b981;
+  border-color: #10b981;
+}/* MEMBERSHIP HEADER ALIGNMENT */
+
+.admin-membership-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-membership-header > div:first-child {
+  margin-right: auto;
+}
+
+.admin-membership-header > a {
+  flex-shrink: 0;
+}/* FINTREX VENTURE - PAYMENT FILTERS */
+
+.payment-filter-panel {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 24px 0;
+}
+
+.payment-filter-panel h2 {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.payment-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.payment-filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.payment-search-field {
+  grid-column: 1 / -1;
+}
+
+.payment-filter-field label {
+  color: #a4b1c5;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.payment-filter-field input,
+.payment-filter-field select {
+  width: 100%;
+  min-width: 0;
+  background: #080f1c;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 12px;
+  color: #ffffff;
+  font-size: 14px;
+  color-scheme: dark;
+}
+
+.payment-filter-field input:focus,
+.payment-filter-field select:focus {
+  outline: 2px solid #34d399;
+  outline-offset: 1px;
+}
+
+.payment-filter-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.payment-filter-apply {
+  background: #34d399;
+  color: #080f1c;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.payment-filter-reset {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+.payment-filter-apply:hover {
+  background: #10b981;
+}
+
+.payment-filter-reset:hover {
+  background: #263449;
+}
+
+@media (max-width: 900px) {
+  .payment-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .payment-filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-filter-panel {
+    padding: 16px;
+  }
+}/* FINTREX VENTURE - PAYMENT EXPORT */
+
+.payment-export-button {
+  background: #34d399;
+  color: #080f1c;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.payment-export-button:hover {
+  background: #10b981;
+}
+
+.payment-export-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0;
+}/* FINTREX VENTURE - PREMIUM PRICING */
+
+.fv-pricing-page {
+  min-height: 100vh;
+  background: #080f1c;
+  color: #f8fafc;
+  padding: 30px max(5%, 20px);
+}
+
+.fv-pricing-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.fv-pricing-brand {
+  color: #34d399;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+
+.fv-pricing-nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.fv-pricing-nav-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.fv-pricing-hero {
+  text-align: center;
+  padding: 75px 15px 55px;
+}
+
+.fv-pricing-eyebrow {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.fv-pricing-hero h1 {
+  font-size: clamp(36px, 5vw, 62px);
+  line-height: 1.15;
+  margin: 20px 0;
+  font-weight: 700;
+}
+
+.fv-pricing-hero h1 span {
+  color: #34d399;
+}
+
+.fv-pricing-hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #94a3b8;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.fv-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.fv-pricing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 18px;
+  padding: 30px;
+}
+
+.fv-pricing-featured {
+  border: 2px solid #34d399;
+}
+
+.fv-pricing-tag {
+  position: absolute;
+  top: -13px;
+  right: 20px;
+  background: #34d399;
+  color: #080f1c;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.fv-pricing-card h2 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.fv-pricing-description {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 48px;
+}
+
+.fv-pricing-amount {
+  font-size: 48px;
+  font-weight: 700;
+  color: #34d399;
+  margin-top: 20px;
+}
+
+.fv-pricing-duration {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.fv-pricing-saving {
+  color: #34d399;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.fv-pricing-divider {
+  height: 1px;
+  background: #263449;
+  margin: 24px 0;
+}
+
+.fv-pricing-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+  flex: 1;
+}
+
+.fv-pricing-features li {
+  display: flex;
+  gap: 12px;
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.fv-pricing-features li span {
+  color: #34d399;
+  font-weight: 700;
+}
+
+.fv-pricing-button,
+.fv-pricing-disabled {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  text-align: center;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fv-pricing-button {
+  background: #34d399;
+  color: #080f1c;
+}
+
+.fv-pricing-button:hover {
+  background: #10b981;
+}
+
+.fv-pricing-disabled {
+  background: #263449;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.fv-pricing-notice {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 24px auto;
+  line-height: 1.7;
+}
+
+.fv-pricing-section {
+  max-width: 1200px;
+  margin: 70px auto;
+}
+
+.fv-pricing-section h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.fv-pricing-section > p {
+  color: #94a3b8;
+  margin-bottom: 24px;
+}
+
+.fv-pricing-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #263449;
+  border-radius: 14px;
+}
+
+.fv-pricing-table {
+  width: 100%;
+  min-width: 550px;
+  border-collapse: collapse;
+  background: #111c2e;
+}
+
+.fv-pricing-table th,
+.fv-pricing-table td {
+  padding: 17px;
+  border-bottom: 1px solid #263449;
+  text-align: center;
+  font-size: 14px;
+}
+
+.fv-pricing-table th:first-child,
+.fv-pricing-table td:first-child {
+  text-align: left;
+}
+
+.fv-pricing-table th {
+  background: #172438;
+  color: #f8fafc;
+}
+
+.fv-feature-yes {
+  color: #34d399;
+  font-weight: 700;
+}
+
+.fv-feature-no {
+  color: #64748b;
+}
+
+.fv-pricing-faq details {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+
+.fv-pricing-faq summary {
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.fv-pricing-faq details p {
+  color: #94a3b8;
+  line-height: 1.8;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.fv-pricing-disclaimer {
+  max-width: 1200px;
+  margin: 40px auto;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+  background: #111c2e;
+}
+
+.fv-pricing-disclaimer h3 {
+  color: #cbd5e1;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.fv-pricing-disclaimer p {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.fv-pricing-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-top: 1px solid #263449;
+  padding-top: 25px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.fv-pricing-footer a {
+  color: #34d399;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .fv-pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+  }
+
+  .fv-pricing-hero {
+    padding: 50px 10px 40px;
+  }
+
+  .fv-pricing-card {
+    padding: 24px;
+  }
+}/* FINTREX VENTURE - CURRENT MEMBERSHIP */
+
+.fv-current-membership {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  padding: 28px;
+  background: #111c2e;
+  border: 1px solid #34d399;
+  border-radius: 16px;
+}
+
+.fv-current-label {
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.fv-current-membership h2 {
+  color: #34d399;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.fv-current-membership p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.fv-current-membership .fv-current-status {
+  color: #34d399;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.fv-current-dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.fv-current-dates > div {
+  background: #080f1c;
+  border: 1px solid #263449;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.fv-current-dates p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.fv-current-dates strong {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.fv-current-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.fv-current-actions a {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 1px solid #34d399;
+  border-radius: 8px;
+  color: #34d399;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fv-current-actions a:first-child {
+  background: #34d399;
+  color: #080f1c;
+}
+
+.fv-current-actions a:hover {
+  background: #10b981;
+  color: #080f1c;
+}
+
+@media (max-width: 600px) {
+  .fv-current-membership {
+    padding: 20px;
+  }
+
+  .fv-current-dates {
+    grid-template-columns: 1fr;
+  }
+}/* FINTREX VENTURE - GLOBAL TYPOGRAPHY */
+
+html,
+body {
+  font-family: var(--font-inter), Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: inherit;
+  letter-spacing: -0.025em;
+}
+
+table {
+  font-variant-numeric: tabular-nums;
+}/* FINTREX VENTURE - PROFESSIONAL HEADER */
+
+.fv-site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8, 15, 28, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #263449;
+}
+
+.fv-header-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 18px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.fv-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.fv-brand-logo {
+  width: 46px;
+  height: 46px;
+  background: #34d399;
+  color: #080f1c;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.fv-brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.fv-brand-name {
+  color: #f8fafc;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.fv-brand-tagline {
+  color: #34d399;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.fv-header-navigation {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.fv-header-navigation a {
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.fv-header-navigation a:hover {
+  color: #34d399;
+}
+
+.fv-header-actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.fv-header-account {
+  background: #34d399;
+  color: #080f1c;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.fv-header-account:hover {
+  background: #10b981;
+}
+
+.fv-site-header a:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 5px;
+}
+
+@media (max-width: 1050px) {
+  .fv-header-container {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .fv-header-navigation {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    border-top: 1px solid #263449;
+    padding-top: 16px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .fv-header-container {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .fv-brand-logo {
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+  }
+
+  .fv-brand-name {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .fv-brand-tagline {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .fv-header-navigation {
+    gap: 18px;
+  }
+
+  .fv-header-navigation a {
+    font-size: 12px;
+  }
+
+  .fv-header-account {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+}.fv-header-actions {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.fv-header-login {
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fv-header-login:hover {
+  color: #34d399;
+}/* FINTREX VENTURE - PREMIUM HERO SECTION */
+
+.fv-hero {
+  padding: 80px 5% 50px;
+  background: radial-gradient(
+    ellipse at top right,
+    #15352f 0%,
+    #080f1c 55%
+  );
+  color: #f8fafc;
+}
+
+.fv-hero-grid {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.fv-hero-tagline {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 24px;
+}
+
+.fv-hero-content h1 {
+  font-size: clamp(36px, 4.5vw, 64px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -2px;
+  color: #f8fafc;
+  margin: 0 0 24px;
+}
+
+.fv-hero-content h1 span {
+  color: #34d399;
+}
+
+.fv-hero-description {
+  max-width: 580px;
+  font-size: 17px;
+  line-height: 1.9;
+  color: #94a3b8;
+}
+
+.fv-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.fv-hero-primary,
+.fv-hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.fv-hero-primary {
+  background: #34d399;
+  color: #080f1c;
+}
+
+.fv-hero-primary:hover {
+  background: #10b981;
+}
+
+.fv-hero-secondary {
+  border: 1px solid #34d399;
+  color: #34d399;
+}
+
+.fv-hero-secondary:hover {
+  background: rgba(52, 211, 153, 0.1);
+}
+
+/* RATING FRAMEWORK CARD */
+
+.fv-hero-rating-card {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 20px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.fv-hero-card-label {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.fv-hero-rating {
+  color: #34d399;
+  font-size: 76px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-top: 20px;
+}
+
+.fv-hero-rating-card h3 {
+  color: #34d399;
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.fv-hero-rating-note {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.fv-hero-parameters {
+  border-top: 1px solid #263449;
+  margin-top: 25px;
+  padding-top: 25px;
+  display: grid;
+  gap: 18px;
+}
+
+.fv-hero-parameter-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: #cbd5e1;
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.fv-hero-parameter-label strong {
+  color: #34d399;
+}
+
+.fv-hero-progress {
+  height: 6px;
+  background: #263449;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fv-hero-progress > div {
+  height: 100%;
+  background: #34d399;
+  border-radius: 10px;
+}
+
+/* PLATFORM HIGHLIGHTS */
+
+.fv-hero-stats {
+  max-width: 1320px;
+  margin: 55px auto 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.fv-hero-stat {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 12px;
+  padding: 24px 15px;
+  text-align: center;
+}
+
+.fv-hero-stat strong {
+  display: block;
+  color: #34d399;
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.fv-hero-stat span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* RESPONSIVE HERO */
+
+@media (max-width: 1000px) {
+  .fv-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .fv-hero-content {
+    text-align: center;
+  }
+
+  .fv-hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .fv-hero-buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .fv-hero {
+    padding: 45px 16px 30px;
+  }
+
+  .fv-hero-content h1 {
+    font-size: 36px;
+    letter-spacing: -1px;
+  }
+
+  .fv-hero-description {
+    font-size: 14px;
+  }
+
+  .fv-hero-rating-card {
+    padding: 24px 18px;
+  }
+
+  .fv-hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .fv-hero-stat strong {
+    font-size: 26px;
+  }
+
+  .fv-hero-buttons a {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}/* FINTREX VENTURE - IPO TABLE */
+
+.fv-ipo-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #111c2e;
+  color: #f8fafc;
+  font-size: 14px;
+  text-align: left;
+}
+
+.fv-ipo-table thead th {
+  background: #172438;
+  color: #94a3b8;
+  padding: 18px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #263449;
+  white-space: nowrap;
+}
+
+.fv-ipo-table tbody td {
+  padding: 20px 16px;
+  border-bottom: 1px solid #263449;
+  vertical-align: middle;
+}
+
+.fv-ipo-table tbody tr:hover {
+  background: #19283d;
+}
+
+.fv-ipo-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.fv-ipo-table tbody td:first-child {
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.fv-ipo-table a {
+  color: #34d399;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fv-ipo-table a:hover {
+  color: #6ee7b7;
+}
+
+@media (max-width: 768px) {
+  .fv-ipo-table {
+    font-size: 12px;
+  }
+
+  .fv-ipo-table thead th,
+  .fv-ipo-table tbody td {
+    padding: 14px 12px;
+  }
+}/* FINTREX VENTURE - IPO RATING BADGES */
+
+.fv-rating-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 52px;
+  padding: 7px 12px;
+  border: 1px solid currentColor;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.fv-rating-badge[data-rating="AA+"],
+.fv-rating-badge[data-rating="AA"] {
+  color: #34d399;
+  background: rgba(52, 211, 153, 0.12);
+}
+
+.fv-rating-badge[data-rating="A"] {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.12);
+}
+
+.fv-rating-badge[data-rating="BB+"],
+.fv-rating-badge[data-rating="BB"] {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.12);
+}
+
+.fv-rating-badge[data-rating="B"] {
+  color: #fb923c;
+  background: rgba(251, 146, 60, 0.12);
+}
+
+.fv-rating-badge[data-rating="C"] {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.12);
+}
+
+.fv-rating-badge[data-rating="NR"] {
+  color: #94a3b8;
+  background: rgba(148, 163, 184, 0.12);
+}/* FINTREX VENTURE - IPO STATUS */
+
+.fv-ipo-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  white-space: nowrap;
+  color: #94a3b8;
+  background: rgba(148, 163, 184, 0.12);
+}
+
+.fv-ipo-status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.fv-ipo-status[data-status="upcoming"] {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.12);
+}
+
+.fv-ipo-status[data-status="open"] {
+  color: #34d399;
+  background: rgba(52, 211, 153, 0.12);
+}
+
+.fv-ipo-status[data-status="closed"] {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.12);
+}
+
+.fv-ipo-status[data-status="listed"] {
+  color: #a78bfa;
+  background: rgba(167, 139, 250, 0.12);
+}
+
+.fv-ipo-status[data-status="withdrawn"] {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.12);
+}/* FINTREX VENTURE - PROFESSIONAL IPO FILTERS */
+
+.ipo-filter-panel {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* SEARCH BAR */
+
+.ipo-filter-panel .ipo-search {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  padding: 16px 20px;
+  background: #080f1c;
+  border: 1px solid #334155;
+  border-radius: 9px;
+  color: #f8fafc;
+  font-size: 14px;
+}
+
+.ipo-filter-panel .ipo-search::placeholder {
+  color: #94a3b8;
+}
+
+.ipo-filter-panel .ipo-search:focus {
+  outline: 2px solid #34d399;
+  outline-offset: 2px;
+}
+
+/* SEGMENT TABS */
+
+.ipo-filter-panel .ipo-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ipo-filter-panel .filter-tab {
+  background: #172438;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 11px 22px;
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.ipo-filter-panel .filter-tab:hover {
+  border-color: #34d399;
+  color: #34d399;
+}
+
+.ipo-filter-panel .filter-tab.active {
+  background: #34d399;
+  border-color: #34d399;
+  color: #080f1c;
+}
+
+/* FILTER DROPDOWNS */
+
+.ipo-filter-panel .ipo-filter-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.ipo-filter-panel .ipo-filter-controls select {
+  flex: 1;
+  min-width: 160px;
+  background: #080f1c;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 13px 16px;
+  font-size: 13px;
+  cursor: pointer;
+  color-scheme: dark;
+}
+
+/* RESET BUTTON */
+
+.ipo-filter-panel .reset-filters {
+  background: transparent;
+  border: 1px solid #475569;
+  color: #cbd5e1;
+  border-radius: 8px;
+  padding: 13px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ipo-filter-panel .reset-filters:hover {
+  color: #34d399;
+  border-color: #34d399;
+}
+
+.ipo-filter-panel button:focus-visible,
+.ipo-filter-panel select:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 3px;
+}
+
+/* RESULT COUNT */
+
+.ipo-filter-panel .ipo-result-count {
+  border-top: 1px solid #263449;
+  padding-top: 16px;
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  .ipo-filter-panel {
+    padding: 16px;
+    gap: 15px;
+  }
+
+  .ipo-filter-panel .filter-tab {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .ipo-filter-panel .ipo-filter-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ipo-filter-panel .ipo-filter-controls select,
+  .ipo-filter-panel .reset-filters {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}/* FINTREX VENTURE - MARKET OVERVIEW */
+
+.fv-market-overview {
+  background: #080f1c;
+  padding: 50px 5%;
+}
+
+.fv-market-heading {
+  max-width: 1320px;
+  margin: 0 auto 30px;
+}
+
+.fv-market-heading p {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.fv-market-heading h2 {
+  color: #f8fafc;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.fv-market-heading span {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.fv-market-grid {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.fv-market-card {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 14px;
+  padding: 25px;
+  transition: transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.fv-market-card:hover {
+  transform: translateY(-4px);
+  border-color: #34d399;
+}
+
+.fv-market-card p {
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.fv-market-card h3 {
+  font-size: 42px;
+  font-weight: 800;
+  margin: 18px 0 12px;
+  color: #34d399;
+}
+
+.fv-market-card[data-color="blue"] h3 {
+  color: #60a5fa;
+}
+
+.fv-market-card[data-color="purple"] h3 {
+  color: #a78bfa;
+}
+
+.fv-market-card span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.fv-market-error {
+  max-width: 1320px;
+  margin: 20px auto 0;
+  color: #f87171;
+  font-size: 13px;
+}
+
+@media (max-width: 1000px) {
+  .fv-market-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .fv-market-overview {
+    padding: 30px 16px;
+  }
+
+  .fv-market-grid {
+    gap: 12px;
+  }
+
+  .fv-market-card {
+    padding: 18px 14px;
+  }
+
+  .fv-market-card h3 {
+    font-size: 32px;
+  }
+
+  .fv-market-card p {
+    font-size: 12px;
+  }
+}/* FINTREX VENTURE - RATING METHODOLOGY */
+
+.fv-methodology {
+  background: #080f1c;
+  padding: 65px 5%;
+  color: #f8fafc;
+}
+
+.fv-methodology-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.fv-methodology-tag {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.fv-methodology h2 {
+  font-size: clamp(28px, 4vw, 36px);
+  margin-bottom: 12px;
+}
+
+.fv-methodology-description {
+  color: #94a3b8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* RESEARCH WEIGHTAGE CARD */
+
+.fv-weightage-card {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 16px;
+  padding: 32px;
+  margin-top: 30px;
+}
+
+.fv-weightage-card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.fv-weightage-card > p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 28px;
+}
+
+.fv-weightage-item {
+  margin-bottom: 24px;
+}
+
+.fv-weightage-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.fv-weightage-label strong {
+  color: #34d399;
+  font-weight: 700;
+}
+
+.fv-weightage-track {
+  height: 9px;
+  background: #263449;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fv-weightage-fill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #10b981,
+    #34d399
+  );
+  border-radius: 10px;
+}
+
+.fv-weightage-total {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #263449;
+  padding-top: 20px;
+  margin-top: 30px;
+}
+
+.fv-weightage-total strong:last-child {
+  color: #34d399;
+}
+
+/* RATING SCALE */
+
+.fv-rating-scale-heading {
+  font-size: 24px;
+  margin: 40px 0 20px;
+}
+
+.fv-methodology-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(7, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.fv-methodology-card {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 12px;
+  padding: 25px 12px;
+  text-align: center;
+}
+
+.fv-methodology-grade {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.fv-methodology-card p {
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+/* STANDARDIZED RATING COLORS */
+
+.fv-methodology-grade[data-rating="AA+"],
+.fv-methodology-grade[data-rating="AA"] {
+  color: #34d399;
+}
+
+.fv-methodology-grade[data-rating="A"] {
+  color: #60a5fa;
+}
+
+.fv-methodology-grade[data-rating="BB+"],
+.fv-methodology-grade[data-rating="BB"] {
+  color: #fbbf24;
+}
+
+.fv-methodology-grade[data-rating="B"] {
+  color: #fb923c;
+}
+
+.fv-methodology-grade[data-rating="C"] {
+  color: #f87171;
+}
+
+/* RISK DISCLOSURE */
+
+.fv-methodology-disclosure {
+  background: #111c2e;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 30px;
+}
+
+.fv-methodology-disclosure h4 {
+  color: #e2e8f0;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.fv-methodology-disclosure p {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 1100px) {
+  .fv-methodology-grid {
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .fv-methodology {
+    padding: 40px 16px;
+  }
+
+  .fv-weightage-card {
+    padding: 20px;
+  }
+
+  .fv-methodology-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .fv-methodology-grade {
+    font-size: 30px;
+  }
+
+  .fv-weightage-label {
+    font-size: 12px;
+  }
+}/* FINTREX VENTURE - PREMIUM RESEARCH */
+
+.fv-premium {
+  background: #080f1c;
+  padding: 70px 5%;
+  color: #f8fafc;
+}
+
+.fv-premium-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.fv-premium-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.fv-premium-tag {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.fv-premium-heading h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 15px;
+}
+
+.fv-premium-heading h2 span {
+  color: #34d399;
+}
+
+.fv-premium-description {
+  color: #94a3b8;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* PREMIUM FEATURE CARDS */
+
+.fv-premium-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.fv-premium-feature {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 14px;
+  padding: 28px 24px;
+  transition: border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.fv-premium-feature:hover {
+  border-color: #34d399;
+  transform: translateY(-4px);
+}
+
+.fv-premium-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  background: rgba(52, 211, 153, 0.12);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  border-radius: 10px;
+  color: #34d399;
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.fv-premium-feature h3 {
+  color: #f8fafc;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.fv-premium-feature p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* PREMIUM PRICING PANEL */
+
+.fv-premium-pricing {
+  margin-top: 40px;
+  padding: 40px;
+  background: radial-gradient(
+    ellipse at top right,
+    #15352f,
+    #111c2e 65%
+  );
+  border: 1px solid #263449;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.fv-premium-pricing h3 {
+  font-size: clamp(22px, 3vw, 28px);
+  margin-bottom: 30px;
+}
+
+.fv-premium-plans {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.fv-premium-plan {
+  position: relative;
+  background: #080f1c;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 30px 20px;
+}
+
+.fv-premium-plan p {
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.fv-premium-plan h4 {
+  color: #34d399;
+  font-size: 48px;
+  font-weight: 800;
+  margin: 12px 0 5px;
+}
+
+.fv-premium-plan > span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.fv-premium-annual {
+  border-color: #34d399;
+}
+
+.fv-premium-plan .fv-premium-best-value {
+  position: absolute;
+  top: -13px;
+  right: 15px;
+  background: #34d399;
+  color: #080f1c;
+  border-radius: 20px;
+  padding: 5px 14px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.fv-premium-saving {
+  color: #34d399;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+/* MEMBERSHIP BUTTONS */
+
+.fv-premium-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.fv-premium-primary,
+.fv-premium-secondary {
+  display: inline-block;
+  padding: 15px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.fv-premium-primary {
+  background: #34d399;
+  color: #080f1c;
+}
+
+.fv-premium-primary:hover {
+  background: #10b981;
+}
+
+.fv-premium-secondary {
+  border: 1px solid #34d399;
+  color: #34d399;
+}
+
+.fv-premium-secondary:hover {
+  background: rgba(52, 211, 153, 0.1);
+}
+
+.fv-premium-buttons a:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+.fv-premium-note {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 24px;
+  line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+  .fv-premium-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .fv-premium {
+    padding: 40px 16px;
+  }
+
+  .fv-premium-grid,
+  .fv-premium-plans {
+    grid-template-columns: 1fr;
+  }
+
+  .fv-premium-feature {
+    padding: 22px;
+  }
+
+  .fv-premium-pricing {
+    padding: 28px 18px;
+  }
+
+  .fv-premium-buttons a {
+    width: 100%;
+  }
+}/* FINTREX VENTURE - CONTACT SECTION */
+
+.fv-contact {
+  background: #080f1c;
+  padding: 50px 5% 70px;
+  color: #f8fafc;
+}
+
+.fv-contact-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 55px 30px;
+  background: radial-gradient(
+    ellipse at top center,
+    #15352f,
+    #111c2e 65%
+  );
+  border: 1px solid #263449;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.fv-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 25px;
+  background: rgba(52, 211, 153, 0.12);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  border-radius: 14px;
+  color: #34d399;
+  font-size: 30px;
+}
+
+.fv-contact-tag {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 15px;
+}
+
+.fv-contact h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin-bottom: 18px;
+}
+
+.fv-contact-description {
+  max-width: 600px;
+  margin: 0 auto 25px;
+  color: #94a3b8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.fv-contact-email {
+  color: #34d399;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.fv-contact-email:hover {
+  text-decoration: underline;
+}
+
+.fv-contact-action {
+  margin-top: 28px;
+}
+
+.fv-contact-button {
+  display: inline-block;
+  padding: 15px 32px;
+  background: #34d399;
+  color: #080f1c;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.fv-contact-button:hover {
+  background: #10b981;
+}
+
+.fv-contact a:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+.fv-contact-support {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 25px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  .fv-contact {
+    padding: 30px 16px;
+  }
+
+  .fv-contact-container {
+    padding: 35px 20px;
+  }
+
+  .fv-contact-email {
+    font-size: 14px;
+  }
+
+  .fv-contact-button {
+    width: 100%;
+  }
+}/* FINTREX VENTURE - ADMIN ENQUIRIES */
+
+.fv-admin-enquiries {
+  min-height: 100vh;
+  background: #080f1c;
+  color: #f8fafc;
+  padding: 40px 5%;
+}
+
+.fv-enquiry-admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.fv-enquiry-admin-tag {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.fv-enquiry-admin-header h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.fv-enquiry-admin-header p {
+  color: #94a3b8;
+}
+
+.fv-enquiry-admin-header .fv-enquiry-admin-tag {
+  color: #34d399;
+}
+
+.fv-enquiry-back {
+  color: #34d399;
+  border: 1px solid #34d399;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.fv-enquiry-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.fv-enquiry-stat {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.fv-enquiry-stat p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.fv-enquiry-stat h2 {
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.fv-enquiry-list-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.fv-enquiry-list-note {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.fv-enquiry-admin-card {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+
+.fv-enquiry-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.fv-enquiry-card-header h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.fv-enquiry-card-header p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.fv-enquiry-status {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.fv-enquiry-status[data-status="new"] {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.12);
+}
+
+.fv-enquiry-status[data-status="in_progress"] {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.12);
+}
+
+.fv-enquiry-status[data-status="resolved"] {
+  color: #34d399;
+  background: rgba(52, 211, 153, 0.12);
+}
+
+.fv-enquiry-category {
+  color: #34d399;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 20px 0 12px;
+}
+
+.fv-enquiry-message {
+  background: #080f1c;
+  border: 1px solid #263449;
+  border-radius: 8px;
+  padding: 18px;
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.fv-enquiry-admin-notes {
+  margin-top: 20px;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.fv-enquiry-card-footer {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #263449;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.fv-enquiry-empty {
+  padding: 40px;
+  text-align: center;
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 12px;
+  color: #94a3b8;
+}
+
+@media (max-width: 900px) {
+  .fv-enquiry-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .fv-admin-enquiries {
+    padding: 25px 16px;
+  }
+
+  .fv-enquiry-stat {
+    padding: 18px;
+  }
+
+  .fv-enquiry-admin-card {
+    padding: 18px;
+  }
+
+  .fv-enquiry-admin-header h1 {
+    font-size: 26px;
+  }
+}/* =========================================
+   FINTREX VENTURE - CONTACT ENQUIRY FORM
+========================================= */
+
+.fv-enquiry-form {
+  width: 100%;
+  max-width: 780px;
+  box-sizing: border-box;
+  margin: 35px auto 0;
+  padding: 35px;
+  background: #080f1c;
+  border: 1px solid #263449;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.fv-enquiry-form h3 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #f8fafc;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.fv-enquiry-intro {
+  color: #94a3b8;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+/* FORM GRID */
+
+.fv-enquiry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.fv-enquiry-form label {
+  display: block;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+/* INPUT FIELDS */
+
+.fv-enquiry-form input:not([type="checkbox"]),
+.fv-enquiry-form select,
+.fv-enquiry-form textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  background: #111c2e;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 14px 15px;
+  margin-top: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  color-scheme: dark;
+  transition: border-color 0.2s ease;
+}
+
+.fv-enquiry-form input::placeholder,
+.fv-enquiry-form textarea::placeholder {
+  color: #64748b;
+}
+
+.fv-enquiry-form input:focus,
+.fv-enquiry-form select:focus,
+.fv-enquiry-form textarea:focus {
+  border-color: #34d399;
+  outline: 2px solid rgba(52, 211, 153, 0.25);
+  outline-offset: 1px;
+}
+
+.fv-enquiry-form textarea {
+  min-height: 140px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.fv-enquiry-form select {
+  cursor: pointer;
+}
+
+.fv-enquiry-form select option {
+  background: #111c2e;
+  color: #f8fafc;
+}
+
+/* HIDDEN SPAM PROTECTION FIELD */
+
+.fv-enquiry-form [hidden] {
+  display: none !important;
+}
+
+/* CONSENT CHECKBOX */
+
+.fv-enquiry-form .fv-enquiry-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 20px 0 25px;
+  color: #94a3b8;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.fv-enquiry-consent input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #34d399;
+  margin-top: 3px;
+  cursor: pointer;
+}
+
+/* SUBMIT BUTTON */
+
+.fv-enquiry-submit {
+  display: block;
+  width: 100%;
+  padding: 16px 20px;
+  background: #34d399;
+  color: #080f1c;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.fv-enquiry-submit:hover {
+  background: #10b981;
+}
+
+.fv-enquiry-submit:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+.fv-enquiry-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* SUCCESS AND ERROR MESSAGES */
+
+.fv-enquiry-success,
+.fv-enquiry-error {
+  display: block;
+  margin-top: 22px;
+  padding: 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.fv-enquiry-success {
+  background: rgba(52, 211, 153, 0.12);
+  color: #34d399;
+  border: 1px solid #34d399;
+}
+
+.fv-enquiry-error {
+  background: rgba(248, 113, 113, 0.12);
+  color: #f87171;
+  border: 1px solid #f87171;
+}
+
+/* PRIVACY NOTICE */
+
+.fv-enquiry-privacy {
+  color: #94a3b8;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 22px;
+  line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+  .fv-enquiry-form {
+    padding: 22px 16px;
+    margin-top: 25px;
+  }
+
+  .fv-enquiry-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .fv-enquiry-form h3 {
+    font-size: 22px;
+  }
+
+  .fv-enquiry-form label {
+    margin-bottom: 18px;
+  }
+
+  .fv-enquiry-form input:not([type="checkbox"]),
+  .fv-enquiry-form select,
+  .fv-enquiry-form textarea {
+    font-size: 16px;
+  }
+
+  .fv-enquiry-submit {
+    font-size: 14px;
+  }
+
+}/* =========================================
+   FINTREX VENTURE - CONTACT ENQUIRY FORM
+========================================= */
+
+.fv-enquiry-form {
+  width: 100%;
+  max-width: 780px;
+  box-sizing: border-box;
+  margin: 35px auto 0;
+  padding: 35px;
+  background: #080f1c;
+  border: 1px solid #263449;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.fv-enquiry-form h3 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #f8fafc;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.fv-enquiry-intro {
+  color: #94a3b8;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+/* FORM GRID */
+
+.fv-enquiry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.fv-enquiry-form label {
+  display: block;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+/* INPUT FIELDS */
+
+.fv-enquiry-form input:not([type="checkbox"]),
+.fv-enquiry-form select,
+.fv-enquiry-form textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  background: #111c2e;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 14px 15px;
+  margin-top: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  color-scheme: dark;
+  transition: border-color 0.2s ease;
+}
+
+.fv-enquiry-form input::placeholder,
+.fv-enquiry-form textarea::placeholder {
+  color: #64748b;
+}
+
+.fv-enquiry-form input:focus,
+.fv-enquiry-form select:focus,
+.fv-enquiry-form textarea:focus {
+  border-color: #34d399;
+  outline: 2px solid rgba(52, 211, 153, 0.25);
+  outline-offset: 1px;
+}
+
+.fv-enquiry-form textarea {
+  min-height: 140px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.fv-enquiry-form select {
+  cursor: pointer;
+}
+
+.fv-enquiry-form select option {
+  background: #111c2e;
+  color: #f8fafc;
+}
+
+/* HIDDEN SPAM PROTECTION FIELD */
+
+.fv-enquiry-form [hidden] {
+  display: none !important;
+}
+
+/* CONSENT CHECKBOX */
+
+.fv-enquiry-form .fv-enquiry-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 20px 0 25px;
+  color: #94a3b8;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.fv-enquiry-consent input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #34d399;
+  margin-top: 3px;
+  cursor: pointer;
+}
+
+/* SUBMIT BUTTON */
+
+.fv-enquiry-submit {
+  display: block;
+  width: 100%;
+  padding: 16px 20px;
+  background: #34d399;
+  color: #080f1c;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.fv-enquiry-submit:hover {
+  background: #10b981;
+}
+
+.fv-enquiry-submit:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+.fv-enquiry-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* SUCCESS AND ERROR MESSAGES */
+
+.fv-enquiry-success,
+.fv-enquiry-error {
+  display: block;
+  margin-top: 22px;
+  padding: 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.fv-enquiry-success {
+  background: rgba(52, 211, 153, 0.12);
+  color: #34d399;
+  border: 1px solid #34d399;
+}
+
+.fv-enquiry-error {
+  background: rgba(248, 113, 113, 0.12);
+  color: #f87171;
+  border: 1px solid #f87171;
+}
+
+/* PRIVACY NOTICE */
+
+.fv-enquiry-privacy {
+  color: #94a3b8;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 22px;
+  line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+  .fv-enquiry-form {
+    padding: 22px 16px;
+    margin-top: 25px;
+  }
+
+  .fv-enquiry-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .fv-enquiry-form h3 {
+    font-size: 22px;
+  }
+
+  .fv-enquiry-form label {
+    margin-bottom: 18px;
+  }
+
+  .fv-enquiry-form input:not([type="checkbox"]),
+  .fv-enquiry-form select,
+  .fv-enquiry-form textarea {
+    font-size: 16px;
+  }
+
+  .fv-enquiry-submit {
+    font-size: 14px;
+  }
+
+}/* FINTREX VENTURE - ENQUIRY STATUS MANAGEMENT */
+
+.fv-enquiry-edit-form {
+  margin-top: 25px;
+  padding: 22px;
+  background: #080f1c;
+  border: 1px solid #263449;
+  border-radius: 10px;
+}
+
+.fv-enquiry-edit-form label {
+  display: block;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.fv-enquiry-edit-form select,
+.fv-enquiry-edit-form textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  margin-top: 10px;
+  background: #111c2e;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  font: inherit;
+  color-scheme: dark;
+}
+
+.fv-enquiry-edit-form select:focus,
+.fv-enquiry-edit-form textarea:focus {
+  outline: 2px solid #34d399;
+  outline-offset: 2px;
+}
+
+.fv-enquiry-edit-form textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.fv-enquiry-save {
+  background: #34d399;
+  color: #080f1c;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 25px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fv-enquiry-save:hover {
+  background: #10b981;
+}
+
+.fv-enquiry-save:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+.fv-admin-enquiries > .fv-enquiry-success,
+.fv-admin-enquiries > .fv-enquiry-error {
+  margin-bottom: 25px;
+}
+
+@media (max-width: 600px) {
+  .fv-enquiry-edit-form {
+    padding: 15px;
+  }
+
+  .fv-enquiry-save {
+    width: 100%;
+  }
+}/* =========================================
+   FINTREX VENTURE - ADMIN ENQUIRY FILTERS
+========================================= */
+
+.fv-enquiry-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 22px;
+  margin: 25px 0 30px;
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 12px;
+}
+
+/* SEARCH AND DROPDOWNS */
+
+.fv-enquiry-filters input,
+.fv-enquiry-filters select {
+  min-width: 0;
+  min-height: 45px;
+  box-sizing: border-box;
+  padding: 12px 15px;
+  background: #080f1c;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  color-scheme: dark;
+}
+
+.fv-enquiry-filters input {
+  flex: 1 1 280px;
+}
+
+.fv-enquiry-filters input::placeholder {
+  color: #94a3b8;
+}
+
+.fv-enquiry-filters select {
+  min-width: 160px;
+  cursor: pointer;
+}
+
+/* APPLY FILTER BUTTON */
+
+.fv-enquiry-filters button {
+  min-height: 45px;
+  padding: 12px 22px;
+  background: #34d399;
+  color: #080f1c;
+  border: 1px solid #34d399;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.fv-enquiry-filters button:hover {
+  background: #10b981;
+}
+
+/* RESET BUTTON */
+
+.fv-enquiry-filters .fv-enquiry-reset {
+  background: transparent;
+  color: #34d399;
+}
+
+.fv-enquiry-filters .fv-enquiry-reset:hover {
+  background: rgba(52, 211, 153, 0.1);
+}
+
+/* FOCUS STYLING */
+
+.fv-enquiry-filters :focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 3px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+  .fv-enquiry-filters {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .fv-enquiry-filters input {
+    flex: auto;
+  }
+
+  .fv-enquiry-filters input,
+  .fv-enquiry-filters select,
+  .fv-enquiry-filters button {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+}/* =========================================
+   FINTREX VENTURE - PROFESSIONAL FOOTER
+========================================= */
+
+.fv-footer {
+  background: #080f1c;
+  border-top: 1px solid #263449;
+  padding: 65px 30px 25px;
+  color: #94a3b8;
+}
+
+.fv-footer-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* FOOTER GRID */
+
+.fv-footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 45px;
+}
+
+/* BRAND SECTION */
+
+.fv-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-decoration: none;
+}
+
+.fv-footer-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background: #34d399;
+  color: #080f1c;
+  border-radius: 10px;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.fv-footer-brand strong {
+  display: block;
+  color: #f8fafc;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.fv-footer-brand b {
+  color: #34d399;
+}
+
+.fv-footer-brand small {
+  display: block;
+  color: #94a3b8;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-top: 5px;
+}
+
+.fv-footer-description {
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 22px;
+  max-width: 330px;
+  color: #94a3b8;
+}
+
+.fv-footer-tagline {
+  color: #34d399;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 18px;
+  line-height: 1.7;
+}
+
+/* FOOTER COLUMNS */
+
+.fv-footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.fv-footer-column h4 {
+  color: #f8fafc;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 7px;
+}
+
+.fv-footer-column a {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.fv-footer-column a:hover {
+  color: #34d399;
+}
+
+.fv-footer-column a:focus-visible,
+.fv-footer-brand:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+.fv-footer-pending {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  cursor: default;
+}
+
+/* RISK DISCLAIMER */
+
+.fv-footer-disclaimer {
+  border-top: 1px solid #263449;
+  padding: 28px 0;
+  scroll-margin-top: 100px;
+}
+
+.fv-footer-disclaimer h4 {
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.fv-footer-disclaimer p {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* COPYRIGHT SECTION */
+
+.fv-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-top: 25px;
+  border-top: 1px solid #263449;
+}
+
+.fv-footer-bottom p {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+
+  .fv-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+  }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+  .fv-footer {
+    padding: 40px 20px 25px;
+  }
+
+  .fv-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 20px;
+    padding-bottom: 30px;
+  }
+
+  .fv-footer-brand-section {
+    grid-column: 1 / -1;
+  }
+
+  .fv-footer-column h4 {
+    font-size: 14px;
+  }
+
+  .fv-footer-column a,
+  .fv-footer-pending {
+    font-size: 13px;
+  }
+
+  .fv-footer-description {
+    max-width: 100%;
+  }
+
+  .fv-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+}/* =========================================
+   FINTREX VENTURE - MOBILE NAVIGATION
+========================================= */
+
+.fv-mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  background: #111c2e;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fv-mobile-toggle:hover {
+  border-color: #34d399;
+  color: #34d399;
+}
+
+.fv-mobile-menu {
+  display: none;
+}
+
+.fv-mobile-menu[hidden] {
+  display: none;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 1100px) {
+
+  .fv-site-header .fv-header-navigation,
+  .fv-site-header .fv-header-actions {
+    display: none;
+  }
+
+  .fv-site-header .fv-header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 15px;
+  }
+
+  .fv-mobile-toggle {
+    display: flex;
+  }
+
+  .fv-mobile-menu:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 15px 20px 25px;
+    background: #080f1c;
+    border-top: 1px solid #263449;
+    max-height: 75vh;
+    overflow-y: auto;
+  }
+
+  .fv-mobile-menu > a {
+    display: block;
+    padding: 13px 15px;
+    border-radius: 7px;
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+
+  .fv-mobile-menu > a:hover {
+    background: #111c2e;
+    color: #34d399;
+  }
+
+  .fv-mobile-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-top: 1px solid #263449;
+    margin-top: 15px;
+    padding-top: 20px;
+  }
+
+  .fv-mobile-actions a {
+    display: block;
+    padding: 13px 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .fv-mobile-login {
+    border: 1px solid #334155;
+    color: #f8fafc;
+    background: transparent;
+  }
+
+  .fv-mobile-register {
+    background: #34d399;
+    border: 1px solid #34d399;
+    color: #080f1c;
+  }
+
+  .fv-mobile-account {
+    background: #111c2e;
+    border: 1px solid #334155;
+    color: #34d399;
+  }
+
+  .fv-mobile-register:hover {
+    background: #10b981;
+  }
+
+  .fv-mobile-toggle:focus-visible,
+  .fv-mobile-menu a:focus-visible {
+    outline: 2px solid #34d399;
+    outline-offset: 3px;
+  }
+
+}
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 480px) {
+
+  .fv-site-header .fv-header-container {
+    padding: 12px 15px;
+  }
+
+  .fv-site-header .fv-header-brand {
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .fv-site-header .fv-brand-logo {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    font-size: 17px;
+  }
+
+  .fv-site-header .fv-brand-name {
+    font-size: 13px;
+    letter-spacing: 0.3px;
+  }
+
+  .fv-site-header .fv-brand-tagline {
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+
+}/* =========================================
+   LOGIN-BASED HEADER ACTIONS
+========================================= */
+
+.fv-header-signout {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  background: transparent;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fv-header-signout:hover {
+  color: #f87171;
+  border-color: #f87171;
+  background: rgba(248, 113, 113, 0.08);
+}
+
+.fv-header-signout:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 3px;
+}
+
+.fv-header-actions form,
+.fv-mobile-actions form {
+  margin: 0;
+}
+
+.fv-mobile-actions .fv-header-signout {
+  width: 100%;
+  min-height: 45px;
+  box-sizing: border-box;
+}/* =========================================
+   FINTREX VENTURE - ACTIVE NAVIGATION
+========================================= */
+
+.fv-header-navigation a {
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.fv-header-navigation a.fv-nav-active {
+  color: #34d399;
+  font-weight: 600;
+}
+
+.fv-header-navigation a.fv-nav-active::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #10b981;
+  border-radius: 3px;
+}
+
+/* Mobile active navigation */
+
+.fv-mobile-menu > a.fv-nav-active {
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.10);
+  box-shadow: inset 3px 0 0 #10b981;
+  font-weight: 600;
+  border-radius: 6px;
+}/* =========================================
+   FINTREX VENTURE - LOADING SCREEN
+========================================= */
+
+.fv-loading-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #080f1c;
+  color: #ffffff;
+  padding: 30px;
+}
+
+.fv-loading-container {
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.fv-loading-logo {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+  background: #10b981;
+  color: #052e16;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 800;
+  box-shadow: 0 0 35px rgba(16,185,129,0.15);
+}
+
+.fv-loading-brand {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0 0 8px;
+}
+
+.fv-loading-brand span {
+  color: #34d399;
+}
+
+.fv-loading-tagline {
+  color: #94a3b8;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 35px;
+}
+
+.fv-loading-spinner {
+  width: 44px;
+  height: 44px;
+  border: 4px solid #263449;
+  border-top-color: #10b981;
+  border-radius: 50%;
+  margin: 0 auto 28px;
+  animation: fv-loading-spin 0.9s linear infinite;
+}
+
+.fv-loading-container h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.fv-loading-description {
+  font-size: 14px;
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.fv-loading-progress {
+  width: 180px;
+  height: 4px;
+  margin: 28px auto;
+  background: #263449;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fv-loading-progress-bar {
+  width: 45%;
+  height: 100%;
+  background: #10b981;
+  border-radius: 10px;
+  animation: fv-loading-slide 1.5s ease-in-out infinite;
+}
+
+.fv-loading-footer {
+  margin-top: 35px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+@keyframes fv-loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fv-loading-slide {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(230%);
+  }
+}
+
+@media (max-width: 480px) {
+
+  .fv-loading-brand {
+    font-size: 21px;
+  }
+
+  .fv-loading-container h2 {
+    font-size: 17px;
+  }
+
+  .fv-loading-description {
+    font-size: 13px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .fv-loading-spinner,
+  .fv-loading-progress-bar {
+    animation: none;
+  }
+
+}/* =========================================
+   FINTREX VENTURE - CUSTOM 404 PAGE
+========================================= */
+
+.fv-not-found-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 24px;
+  background: #080f1c;
+  color: #ffffff;
+}
+
+.fv-not-found-container {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+}
+
+.fv-not-found-code {
+  font-size: clamp(100px, 18vw, 170px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -6px;
+  color: #34d399;
+  margin-bottom: 25px;
+  text-shadow: 0 0 60px rgba(16,185,129,0.15);
+}
+
+.fv-not-found-tag {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #34d399;
+  margin-bottom: 20px;
+}
+
+.fv-not-found-container h1 {
+  font-size: clamp(26px, 5vw, 40px);
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.fv-not-found-description {
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #94a3b8;
+}
+
+.fv-not-found-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.fv-not-found-primary,
+.fv-not-found-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.fv-not-found-primary {
+  background: #10b981;
+  color: #052e16;
+  border: 1px solid #10b981;
+}
+
+.fv-not-found-primary:hover {
+  background: #34d399;
+  border-color: #34d399;
+}
+
+.fv-not-found-secondary {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #334155;
+}
+
+.fv-not-found-secondary:hover {
+  color: #34d399;
+  border-color: #10b981;
+  background: rgba(16,185,129,0.08);
+}
+
+.fv-not-found-actions a:focus-visible,
+.fv-not-found-help a:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+.fv-not-found-help {
+  margin-top: 40px;
+  padding-top: 25px;
+  border-top: 1px solid #263449;
+}
+
+.fv-not-found-help p {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.fv-not-found-help a {
+  color: #34d399;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fv-not-found-help a:hover {
+  text-decoration: underline;
+}
+
+.fv-not-found-footer {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+@media (max-width: 480px) {
+
+  .fv-not-found-page {
+    padding: 50px 20px;
+  }
+
+  .fv-not-found-code {
+    letter-spacing: -3px;
+  }
+
+  .fv-not-found-actions {
+    flex-direction: column;
+  }
+
+  .fv-not-found-primary,
+  .fv-not-found-secondary {
+    width: 100%;
+  }
+
+  .fv-not-found-description {
+    font-size: 14px;
+  }
+
+}/* =========================================
+   FINTREX VENTURE - ERROR HANDLING PAGE
+========================================= */
+
+.fv-error-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px;
+  background: #080f1c;
+  color: #ffffff;
+}
+
+.fv-error-container {
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.fv-error-logo {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  background: #10b981;
+  color: #052e16;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.fv-error-brand {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.fv-error-brand span {
+  color: #34d399;
+}
+
+.fv-error-tagline {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #94a3b8;
+  margin-bottom: 35px;
+}
+
+.fv-error-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(245,158,11,0.10);
+  border: 1px solid rgba(245,158,11,0.30);
+  color: #fbbf24;
+  font-size: 44px;
+  font-weight: 700;
+}
+
+.fv-error-tag {
+  color: #fbbf24;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.fv-error-container h1 {
+  font-size: clamp(26px, 5vw, 38px);
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+
+.fv-error-description {
+  max-width: 470px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #94a3b8;
+}
+
+.fv-error-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.fv-error-primary,
+.fv-error-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.fv-error-primary {
+  background: #10b981;
+  color: #052e16;
+  border: 1px solid #10b981;
+}
+
+.fv-error-primary:hover {
+  background: #34d399;
+}
+
+.fv-error-secondary {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #334155;
+}
+
+.fv-error-secondary:hover {
+  border-color: #10b981;
+  color: #34d399;
+}
+
+.fv-error-actions button:focus-visible,
+.fv-error-actions a:focus-visible,
+.fv-error-help a:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+.fv-error-help {
+  margin-top: 40px;
+  padding-top: 25px;
+  border-top: 1px solid #263449;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.fv-error-help a {
+  color: #34d399;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fv-error-help a:hover {
+  text-decoration: underline;
+}
+
+.fv-error-footer {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+@media (max-width: 480px) {
+
+  .fv-error-page {
+    padding: 40px 20px;
+  }
+
+  .fv-error-brand {
+    font-size: 20px;
+  }
+
+  .fv-error-actions {
+    flex-direction: column;
+  }
+
+  .fv-error-primary,
+  .fv-error-secondary {
+    width: 100%;
+  }
+
+  .fv-error-description {
+    font-size: 14px;
+  }
+
+}/* =========================================
+   FINTREX VENTURE - LEGAL PAGES
+========================================= */
+
+.fv-legal-page {
+  background: #080f1c;
+  color: #e2e8f0;
+  min-height: 80vh;
+  padding: 60px 24px;
+}
+
+.fv-legal-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.fv-legal-back {
+  display: inline-block;
+  color: #34d399;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 30px;
+}
+
+.fv-legal-header {
+  padding-bottom: 30px;
+  border-bottom: 1px solid #334155;
+  margin-bottom: 30px;
+}
+
+.fv-legal-tag {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.fv-legal-header h1 {
+  color: #ffffff;
+  font-size: clamp(30px, 5vw, 46px);
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.fv-legal-header p {
+  line-height: 1.8;
+}
+
+.fv-legal-date {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.fv-legal-notice {
+  background: rgba(245,158,11,0.08);
+  border: 1px solid rgba(245,158,11,0.25);
+  color: #fbbf24;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.fv-legal-section {
+  margin-bottom: 24px;
+  padding: 28px;
+  background: #111c2d;
+  border: 1px solid #263449;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.fv-legal-section h2 {
+  color: #34d399;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  line-height: 1.4;
+}
+
+.fv-legal-section p {
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+
+.fv-legal-section p:last-child {
+  margin-bottom: 0;
+}
+
+.fv-legal-contact {
+  background: #080f1c;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 24px;
+  margin-top: 20px;
+}
+
+.fv-legal-contact h3 {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.fv-legal-contact a {
+  color: #34d399;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.fv-legal-page a:hover {
+  text-decoration: underline;
+}
+
+.fv-legal-page a:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+
+  .fv-legal-page {
+    padding: 35px 18px;
+  }
+
+  .fv-legal-section {
+    padding: 20px;
+  }
+
+  .fv-legal-section h2 {
+    font-size: 18px;
+  }
+
+  .fv-legal-section p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .fv-legal-contact {
+    padding: 18px;
+  }
+
+}
